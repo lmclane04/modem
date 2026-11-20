@@ -8,7 +8,7 @@ int main() {
 
     // play one second of sound
     for (int i = 0; i < RATE; i++) {
-        int16_t sample = std::sin(2 * M_PI * FREQ * i / RATE);
+        int16_t sample = std::sin(32767 * 0.3 * 2 * M_PI * FREQ * i / RATE);
         fwrite(&sample, 2, 1, stdout);
     }
 }
