@@ -5,7 +5,7 @@ all:
 listen:
 	rec -q -t raw -r 48000 -e signed -b 16 -c 1 - | ./listener
 
-sender: 
+send: 
 	./sender | play -q -t raw -r 48000 -e signed -b 16 -c 1 -
 
 clean:
