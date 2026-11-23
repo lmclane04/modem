@@ -2,6 +2,13 @@
 - what is the goertzel algorithm? what does it do?
 - can I use it to determine the pitch of a note it just heard from a chunk of samples?
 - what is the algorithm line by line?
-- what is the average power of white noise! 
-
-
+- what is the average power of white noise!
+- how do i avoid having a fsk listener take in garbage white noise bits
+- what is squelch
+- what would an appropriate value for squelch be? how should i find it?
+- how do modems usually work? how is the message carried? is there any extra metadata?
+- what is a preamble and a sync word?
+- whats the simplest protocol to use over modem
+- how do you improve the sound quality of fsk (bit -> sound).
+- how do you keep the phase continuous?
+- how do you do modulo on floating point nums
