@@ -1,16 +1,10 @@
 #include <cmath>
 #include <cstdint>
 #include <cstdio>
-#include <cstdlib>
-#include <cstring>
+#include "modem.hh"
 
 using namespace std;
 
-constexpr int RATE = 48000;
-constexpr int BAUD = 20; // bits per sec
-constexpr int N = RATE / BAUD; // samples per bit
-constexpr double F0 = 1000.0; // frequency for bit 0
-constexpr double F1 = 2000.0; // frequency for bit 1
 constexpr double A = 32767 * 0.3; // amplitude
 
 static double phase = 0.0;
@@ -20,7 +14,7 @@ static void send_bit(int bit) {
     for (int i = 0; i < N; i++) {
         int16_t sample = A * sin(phase);
         fwrite(&sample, 2, 1, stdout);
-        phase = fmod(phase + 2 * M_PI * f * i / RATE, 2 * M_PI);
+        phase = fmod(phase + 2 * M_PI * f / RATE, 2 * M_PI);
     }
 } 
 

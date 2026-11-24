@@ -1,13 +1,10 @@
 #include <cmath>
 #include <cstdint>
 #include <cstdio>
+#include <vector>
+#include "modem.hh"
 
-
-constexpr int RATE = 48000;
-constexpr int BAUD = 20; // bits per sec
-constexpr int N = RATE / BAUD; // samples per bit
-constexpr double F0 = 1000.0; // frequency for bit 0
-constexpr double F1 = 2000.0; // frequency for bit 1
+using namespace std;
 
 
 static double goertzel_power(const int16_t* chunk, double f) {
