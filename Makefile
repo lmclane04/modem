@@ -1,9 +1,9 @@
 all: listener sender
 
-listener:
+listener: listener.cc modem.hh
 	clang++ -std=c++17 -O2 -o listener listener.cc
 
-sender: 
+sender: sender.cc modem.hh
 	clang++ -std=c++17 -O2 -o sender sender.cc
 
 
