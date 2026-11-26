@@ -12,3 +12,7 @@
 - how do you improve the sound quality of fsk (bit -> sound).
 - how do you keep the phase continuous?
 - how do you do modulo on floating point nums
+- how do i do max on floating point numbers?
+- in a binary fsk listener, how do i figure out exactly where the start bit is and line it up correctly so i read and interpret the bits properly? I have goertzel algorithm already
+- in general i should read the listened input with a sliding window? when should i remove old samples from the window?
+
